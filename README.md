@@ -4,5 +4,5 @@ Este repositório é o Desafio de Projeto que fecha o Bootcamp [Neo4j Certified 
 
 ## Minha Certificação
 
-- **Nome:** Rodrigo Carvalho de Britoe
-- **Certificado:** [https://graphacademy.neo4j.com/c/seu-codigo](https://graphacademy.neo4j.com/c/f7ba8950-3c85-4ecb-9f73-caac4a7a9a06)
+- **Nome:** Rodrigo Carvalho de Brito
+- **Certificado:** [https://graphacademy.neo4j.com/c/f7ba8950-3c85-4ecb-9f73-caac4a7a9a06](https://graphacademy.neo4j.com/c/f7ba8950-3c85-4ecb-9f73-caac4a7a9a06)
